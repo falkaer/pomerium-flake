@@ -20,14 +20,14 @@
       system:
       let
         pkgs = nixpkgs.legacyPackages.${system};
-        version = "v0.34.2";
+        version = "v0.34.3";
         x86_64-linux = pkgs.fetchurl {
           url = "https://github.com/pomerium/pomerium/releases/download/${version}/pomerium-linux-amd64.tar.gz";
-          hash = "sha256-0tjTPSU0BJ2Jzz1b0oX9KzGRnUf35LcALppoS/Zlvoc=";
+          hash = "sha256-e8Nw/AiYs5jrwhPFSvWwnP7LnMdNmNMbS5BjzLtjJ0o=";
         };
         aarch64-linux = pkgs.fetchurl {
           url = "https://github.com/pomerium/pomerium/releases/download/${version}/pomerium-linux-arm64.tar.gz";
-          hash = "sha256-YhxPn4PohK5sY6wB58Bz20+PQnAHzfQJc5DEQcGlrWw=";
+          hash = "sha256-S/hG91Ulq4gTGQaZ9EhtPfux33VG0fPMY2MWcfV/s6g=";
         };
       in
       {
